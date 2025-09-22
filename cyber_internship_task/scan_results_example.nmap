@@ -1,0 +1,18 @@
+# Nmap 7.93 scan initiated Sat Sep 20 12:00:00 2025 as: nmap -sS -sV -O -oN scan_results_example.nmap 192.168.1.0/24
+Nmap scan report for 192.168.1.1
+Host is up (0.0012s latency).
+Not shown: 65532 closed ports
+PORT    STATE SERVICE VERSION
+22/tcp  open  ssh     OpenSSH 7.9p1 Debian 10 (protocol 2.0)
+80/tcp  open  http    nginx 1.18.0
+443/tcp open  https   nginx 1.18.0
+MAC Address: AA:BB:CC:DD:EE:FF (Vendor)
+
+Nmap scan report for 192.168.1.42
+Host is up (0.0023s latency).
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.2p1
+139/tcp open netbios-ssn Samba smbd 4.9.5
+445/tcp open microsoft-ds Samba smbd 4.9.5
+
+# Nmap done at Sat Sep 20 12:00:10 2025 -- 256 IP addresses scanned (4 hosts up)

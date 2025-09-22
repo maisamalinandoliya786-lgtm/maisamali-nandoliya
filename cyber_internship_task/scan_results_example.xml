@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!DOCTYPE nmaprun>
+<nmaprun>
+  <host>
+    <address addr="192.168.1.1" addrtype="ipv4"/>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/></port>
+      <port protocol="tcp" portid="80"><state state="open"/></port>
+      <port protocol="tcp" portid="443"><state state="open"/></port>
+    </ports>
+  </host>
+  <host>
+    <address addr="192.168.1.42" addrtype="ipv4"/>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/></port>
+      <port protocol="tcp" portid="139"><state state="open"/></port>
+      <port protocol="tcp" portid="445"><state state="open"/></port>
+    </ports>
+  </host>
+</nmaprun>
